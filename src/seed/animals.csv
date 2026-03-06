@@ -1,0 +1,101 @@
+nombre;especie;raza;edad;descripcion;imagen;disponible
+Luna;Perro;Labrador;3;Perro muy cariñoso y sociable;https://picsum.photos/200;true
+Max;Perro;Pastor Alemán;5;Protector y fiel;https://picsum.photos/200;true
+Bella;Gato;Siames;2;Gata tranquila y elegante;https://picsum.photos/200;true
+Rocky;Perro;Bulldog;4;Le encanta dormir y jugar;https://picsum.photos/200;true
+Milo;Gato;Persa;1;Muy juguetón y curioso;https://picsum.photos/200;true
+Nala;Gato;Bengala;3;Muy activa y cariñosa;https://picsum.photos/200;true
+Thor;Perro;Husky;2;Le encanta correr;https://picsum.photos/200;true
+Coco;Perro;Caniche;6;Muy inteligente y obediente;https://picsum.photos/200;true
+Simba;Gato;Europeo;4;Muy independiente;https://picsum.photos/200;true
+Kira;Perro;Golden Retriever;3;Extremadamente sociable;https://picsum.photos/200;true
+Leo;Gato;Maine Coon;2;Grande y tranquilo;https://picsum.photos/200;true
+Lola;Perro;Beagle;5;Muy activa y curiosa;https://picsum.photos/200;true
+Zeus;Perro;Rottweiler;6;Fuerte y protector;https://picsum.photos/200;true
+Mia;Gato;Sphynx;3;Muy cariñosa;https://picsum.photos/200;true
+Toby;Perro;Chihuahua;2;Pequeño pero valiente;https://picsum.photos/200;true
+Olivia;Gato;Angora;1;Dulce y juguetona;https://picsum.photos/200;true
+Bruno;Perro;Dálmata;4;Muy energético;https://picsum.photos/200;true
+Chloe;Gato;Azul Ruso;5;Tranquila y observadora;https://picsum.photos/200;true
+Rex;Perro;Boxer;3;Muy leal y activo;https://picsum.photos/200;true
+Lia;Gato;Europeo;2;Muy mimosa;https://picsum.photos/200;true
+Duke;Perro;Labrador;4;Muy familiar;https://picsum.photos/200;true
+Molly;Gato;Siames;3;Muy curiosa;https://picsum.photos/200;true
+Bobby;Perro;Bulldog;5;Le encanta dormir;https://picsum.photos/200;true
+Nina;Gato;Persa;2;Muy tranquila;https://picsum.photos/200;true
+Rocko;Perro;Pastor Alemán;6;Muy protector;https://picsum.photos/200;true
+Luna2;Perro;Labrador;2;Muy sociable y juguetón;https://picsum.photos/200;true
+Max2;Perro;Pastor Alemán;4;Leal y protector;https://picsum.photos/200;true
+Bella2;Gato;Siames;3;Muy tranquila;https://picsum.photos/200;true
+Rocky2;Perro;Bulldog;5;Le encanta dormir;https://picsum.photos/200;true
+Milo2;Gato;Persa;2;Muy curioso;https://picsum.photos/200;true
+Nala2;Gato;Bengala;4;Muy activa;https://picsum.photos/200;true
+Thor2;Perro;Husky;3;Muy energético;https://picsum.photos/200;true
+Coco2;Perro;Caniche;5;Muy obediente;https://picsum.photos/200;true
+Simba2;Gato;Europeo;2;Independiente;https://picsum.photos/200;true
+Kira2;Perro;Golden Retriever;4;Muy cariñosa;https://picsum.photos/200;true
+Leo2;Gato;Maine Coon;3;Muy tranquilo;https://picsum.photos/200;true
+Lola2;Perro;Beagle;6;Muy activa;https://picsum.photos/200;true
+Zeus2;Perro;Rottweiler;5;Muy fuerte;https://picsum.photos/200;true
+Mia2;Gato;Sphynx;2;Muy cariñosa;https://picsum.photos/200;true
+Toby2;Perro;Chihuahua;3;Muy pequeño y valiente;https://picsum.photos/200;true
+Olivia2;Gato;Angora;2;Muy dulce;https://picsum.photos/200;true
+Bruno2;Perro;Dálmata;5;Muy energético;https://picsum.photos/200;true
+Chloe2;Gato;Azul Ruso;4;Muy observadora;https://picsum.photos/200;true
+Rex2;Perro;Boxer;2;Muy leal;https://picsum.photos/200;true
+Lia2;Gato;Europeo;3;Muy mimosa;https://picsum.photos/200;true
+Duke2;Perro;Labrador;6;Muy familiar;https://picsum.photos/200;true
+Molly2;Gato;Siames;4;Muy curiosa;https://picsum.photos/200;true
+Bobby2;Perro;Bulldog;3;Muy tranquilo;https://picsum.photos/200;true
+Nina2;Gato;Persa;5;Muy tranquila;https://picsum.photos/200;true
+Rocko2;Perro;Pastor Alemán;4;Muy protector;https://picsum.photos/200;true
+Luna3;Perro;Labrador;4;Muy cariñosa;https://picsum.photos/200;true
+Max3;Perro;Pastor Alemán;3;Muy protector;https://picsum.photos/200;true
+Bella3;Gato;Siames;2;Muy elegante;https://picsum.photos/200;true
+Rocky3;Perro;Bulldog;6;Muy tranquilo;https://picsum.photos/200;true
+Milo3;Gato;Persa;4;Muy juguetón;https://picsum.photos/200;true
+Nala3;Gato;Bengala;5;Muy activa;https://picsum.photos/200;true
+Thor3;Perro;Husky;3;Muy energético;https://picsum.photos/200;true
+Coco3;Perro;Caniche;2;Muy obediente;https://picsum.photos/200;true
+Simba3;Gato;Europeo;6;Muy independiente;https://picsum.photos/200;true
+Kira3;Perro;Golden Retriever;5;Muy sociable;https://picsum.photos/200;true
+Leo3;Gato;Maine Coon;4;Muy tranquilo;https://picsum.photos/200;true
+Lola3;Perro;Beagle;3;Muy activa;https://picsum.photos/200;true
+Zeus3;Perro;Rottweiler;2;Muy fuerte;https://picsum.photos/200;true
+Mia3;Gato;Sphynx;4;Muy cariñosa;https://picsum.photos/200;true
+Toby3;Perro;Chihuahua;5;Muy valiente;https://picsum.photos/200;true
+Olivia3;Gato;Angora;3;Muy dulce;https://picsum.photos/200;true
+Bruno3;Perro;Dálmata;6;Muy energético;https://picsum.photos/200;true
+Chloe3;Gato;Azul Ruso;2;Muy observadora;https://picsum.photos/200;true
+Rex3;Perro;Boxer;4;Muy leal;https://picsum.photos/200;true
+Lia3;Gato;Europeo;5;Muy mimosa;https://picsum.photos/200;true
+Duke3;Perro;Labrador;3;Muy familiar;https://picsum.photos/200;true
+Molly3;Gato;Siames;6;Muy curiosa;https://picsum.photos/200;true
+Bobby3;Perro;Bulldog;4;Muy tranquilo;https://picsum.photos/200;true
+Nina3;Gato;Persa;3;Muy tranquila;https://picsum.photos/200;true
+Rocko3;Perro;Pastor Alemán;5;Muy protector;https://picsum.photos/200;true
+Luna4;Perro;Labrador;2;Muy cariñosa y tranquila;https://picsum.photos/200;true
+Max4;Perro;Pastor Alemán;5;Muy protector y leal;https://picsum.photos/200;true
+Bella4;Gato;Siames;3;Muy elegante y tranquila;https://picsum.photos/200;true
+Rocky4;Perro;Bulldog;4;Muy dormilón;https://picsum.photos/200;true
+Milo4;Gato;Persa;2;Muy curioso y juguetón;https://picsum.photos/200;true
+Nala4;Gato;Bengala;6;Muy activa y cariñosa;https://picsum.photos/200;true
+Thor4;Perro;Husky;4;Muy energético y fuerte;https://picsum.photos/200;true
+Coco4;Perro;Caniche;3;Muy obediente y dulce;https://picsum.photos/200;true
+Simba4;Gato;Europeo;5;Muy independiente y tranquilo;https://picsum.photos/200;true
+Kira4;Perro;Golden Retriever;2;Muy sociable y cariñosa;https://picsum.photos/200;true
+Leo4;Gato;Maine Coon;6;Muy grande y tranquilo;https://picsum.photos/200;true
+Lola4;Perro;Beagle;4;Muy activa y juguetona;https://picsum.photos/200;true
+Zeus4;Perro;Rottweiler;3;Muy fuerte y protector;https://picsum.photos/200;true
+Mia4;Gato;Sphynx;2;Muy cariñosa y tranquila;https://picsum.photos/200;true
+Toby4;Perro;Chihuahua;6;Muy pequeño y valiente;https://picsum.photos/200;true
+Olivia4;Gato;Angora;4;Muy dulce y mimosa;https://picsum.photos/200;true
+Bruno4;Perro;Dálmata;5;Muy energético y sociable;https://picsum.photos/200;true
+Chloe4;Gato;Azul Ruso;3;Muy observadora y tranquila;https://picsum.photos/200;true
+Rex4;Perro;Boxer;2;Muy leal y juguetón;https://picsum.photos/200;true
+Lia4;Gato;Europeo;6;Muy mimosa y tranquila;https://picsum.photos/200;true
+Duke4;Perro;Labrador;4;Muy familiar y cariñoso;https://picsum.photos/200;true
+Molly4;Gato;Siames;5;Muy curiosa y activa;https://picsum.photos/200;true
+Bobby4;Perro;Bulldog;3;Muy tranquilo y dormilón;https://picsum.photos/200;true
+Nina4;Gato;Persa;2;Muy tranquila y dulce;https://picsum.photos/200;true
+Rocko4;Perro;Pastor Alemán;6;Muy protector y fuerte;https://picsum.photos/200;true
