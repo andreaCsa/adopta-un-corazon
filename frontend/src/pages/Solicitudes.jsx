@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { buildApiUrl } from "../config/api";
 
 export default function Solicitudes() {
   const [solicitudes, setSolicitudes] = useState([]);
@@ -7,7 +8,7 @@ export default function Solicitudes() {
   const fetchSolicitudes = async () => {
     try {
       const response = await fetch(
-        "http://localhost:3001/api/solicitudes",
+        buildApiUrl("/api/solicitudes"),
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -25,7 +26,7 @@ export default function Solicitudes() {
   const actualizarEstado = async (id, nuevoEstado) => {
     try {
       await fetch(
-        `http://localhost:3001/api/solicitudes/${id}`,
+        buildApiUrl(`/api/solicitudes/${id}`),
         {
           method: "PATCH",
           headers: {

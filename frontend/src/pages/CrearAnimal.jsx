@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { buildApiUrl } from "../config/api";
 
 export default function CrearAnimal() {
   const [nombre, setNombre] = useState("");
@@ -15,7 +16,7 @@ export default function CrearAnimal() {
     try {
       const token = localStorage.getItem("token");
 
-      const response = await fetch("http://localhost:3001/api/animales", {
+      const response = await fetch(buildApiUrl("/api/animales"), {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

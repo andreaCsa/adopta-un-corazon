@@ -97,6 +97,15 @@ button:hover {
   transform: scale(1.05);
 }
 
+a {
+  color: #ffb6c1;
+}
+
+.auth-link-text {
+  margin-top: 16px;
+  text-align: center;
+}
+
 /* TARJETAS ANIMALES */
 .card {
   background-color: rgba(255, 228, 236, 0.9);

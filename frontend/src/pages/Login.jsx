@@ -1,6 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { buildApiUrl } from "../config/api";
 
 function Login() {
   const [email, setEmail] = useState("");
@@ -12,7 +13,7 @@ function Login() {
 
     try {
       const res = await axios.post(
-        "http://localhost:3001/api/users/login",
+        buildApiUrl("/api/users/login"),
         { email, password }
       );
 
@@ -30,9 +31,9 @@ function Login() {
     <div>
       <h1>Acceso</h1>
       <p className="frase-centro">
-  Su lealtad es eterna. Que tu compromiso también lo sea
-  Adopta un corazon de 4 patas
-</p>
+        Su lealtad es eterna. Que tu compromiso tambien lo sea
+        Adopta un corazon de 4 patas
+      </p>
 
       <form onSubmit={handleLogin}>
         <input
@@ -51,6 +52,10 @@ function Login() {
 
         <button type="submit">Entrar</button>
       </form>
+
+      <p className="auth-link-text">
+        Si aun no tienes cuenta, <Link to="/register">registrate aqui</Link>.
+      </p>
     </div>
   );
 }

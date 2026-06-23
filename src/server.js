@@ -10,6 +10,7 @@ import solicitudRoutes from "./routes/solicitudRoutes.js";
 dotenv.config();
 
 const app = express();
+const PORT = process.env.PORT || 3001;
 
 connectDB();
 
@@ -24,6 +25,6 @@ app.use("/api/users", userRoutes);
 app.use("/api/adoptions", adoptionRoutes); 
 app.use("/api/solicitudes", solicitudRoutes);
 
-app.listen(3001, () => {
-  console.log("Servidor corriendo en puerto 3001");
+app.listen(PORT, () => {
+  console.log(`Servidor corriendo en puerto ${PORT}`);
 });

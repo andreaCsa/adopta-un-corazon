@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { buildApiUrl } from "../config/api";
 
 export default function Animales() {
   const [animales, setAnimales] = useState([]);
@@ -11,7 +12,7 @@ export default function Animales() {
   useEffect(() => {
     const fetchAnimales = async () => {
       try {
-        const response = await fetch("http://localhost:3001/api/animales", {
+        const response = await fetch(buildApiUrl("/api/animales"), {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -35,7 +36,7 @@ export default function Animales() {
 
   const handleDelete = async (id) => {
     try {
-      await fetch(`http://localhost:3001/api/animales/${id}`, {
+      await fetch(buildApiUrl(`/api/animales/${id}`), {
         method: "DELETE",
         headers: {
           Authorization: `Bearer ${token}`,
@@ -51,7 +52,7 @@ export default function Animales() {
   const handleAdopt = async (animalId) => {
     try {
       const response = await fetch(
-        "http://localhost:3001/api/solicitudes",
+        buildApiUrl("/api/solicitudes"),
         {
           method: "POST",
           headers: {

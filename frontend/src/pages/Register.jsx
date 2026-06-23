@@ -1,6 +1,7 @@
 import { useState } from "react";
 import axios from "axios";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { buildApiUrl } from "../config/api";
 
 export default function Register() {
   const [name, setName] = useState("");
@@ -12,16 +13,21 @@ export default function Register() {
     e.preventDefault();
 
     try {
-        await axios.post("http://localhost:3001/api/users/register", {
+      const response = await axios.post(buildApiUrl("/api/users/register"), {
         name,
         email,
         password,
       });
 
-      alert("Usuario creado correctamente");
+      if (response.data?.user) {
+        alert("Usuario creado correctamente. Ya puedes iniciar sesion.");
+      }
+
       navigate("/login");
     } catch (error) {
-      alert("Error al registrar usuario");
+      const message =
+        error.response?.data?.error || "Error al registrar usuario";
+      alert(message);
       console.log(error);
     }
   };
@@ -47,13 +53,17 @@ export default function Register() {
 
         <input
           type="password"
-          placeholder="Password"
+          placeholder="Contrasena"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
         />
 
         <button type="submit">Registrarse</button>
       </form>
+
+      <p className="auth-link-text">
+        Si ya tienes cuenta, <Link to="/login">inicia sesion aqui</Link>.
+      </p>
     </div>
   );
 }

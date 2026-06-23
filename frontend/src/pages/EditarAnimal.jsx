@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
+import { buildApiUrl } from "../config/api";
 
 export default function EditarAnimal() {
   const { id } = useParams();
@@ -13,7 +14,7 @@ export default function EditarAnimal() {
   useEffect(() => {
     const fetchAnimal = async () => {
       const response = await fetch(
-        `http://localhost:3001/api/animales/${id}`,
+        buildApiUrl(`/api/animales/${id}`),
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -33,7 +34,7 @@ export default function EditarAnimal() {
   const handleUpdate = async (e) => {
     e.preventDefault();
 
-    await fetch(`http://localhost:3001/api/animales/${id}`, {
+    await fetch(buildApiUrl(`/api/animales/${id}`), {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
