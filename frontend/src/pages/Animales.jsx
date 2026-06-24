@@ -2,8 +2,15 @@ import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { buildApiUrl } from "../config/api";
 
+const demoAnimales = [
+  { _id: "demo-1", nombre: "Luna", especie: "Perro", edad: 3 },
+  { _id: "demo-2", nombre: "Max", especie: "Perro", edad: 5 },
+  { _id: "demo-3", nombre: "Nala", especie: "Gato", edad: 2 },
+];
+
 export default function Animales() {
   const [animales, setAnimales] = useState([]);
+  const [demoMode, setDemoMode] = useState(false);
   const navigate = useNavigate();
 
   const user = JSON.parse(localStorage.getItem("user") || "null");
@@ -19,15 +26,18 @@ export default function Animales() {
         });
 
         if (!response.ok) {
-          setAnimales([]);
+          setAnimales(demoAnimales);
+          setDemoMode(true);
           return;
         }
 
         const data = await response.json();
         setAnimales(Array.isArray(data) ? data : []);
+        setDemoMode(false);
       } catch (error) {
         console.error("Error cargando animales:", error);
-        setAnimales([]);
+        setAnimales(demoAnimales);
+        setDemoMode(true);
       }
     };
 
@@ -82,6 +92,13 @@ export default function Animales() {
         🖤🐾 Dales una segunda oportunidad, no te arrepentirás 🐾🖤
       </p>
 
+      {demoMode && (
+        <p className="subtitle">
+          Modo demostracion activo: se muestra contenido de ejemplo para poder
+          revisar la web sin iniciar sesion.
+        </p>
+      )}
+
       {user?.role === "admin" && (
         <>
           <button onClick={() => navigate("/crear-animal")}>
@@ -119,13 +136,20 @@ export default function Animales() {
               </>
             )}
 
-            {user?.role !== "admin" && (
+            {user?.role && user.role !== "admin" && !demoMode && (
               <button onClick={() => handleAdopt(animal._id)}>
                 Adoptar
               </button>
             )}
           </div>
         ))
+      )}
+
+      {!user && (
+        <p className="auth-link-text">
+          Si quieres probar el acceso, puedes entrar desde{" "}
+          <a href="/login">iniciar sesion</a>.
+        </p>
       )}
     </div>
   );
